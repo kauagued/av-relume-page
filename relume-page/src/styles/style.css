@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    text-decoration: none;
+    background: none;
+    font-family: "popins",sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 72px;
+    padding: 16px 64px;
+    
+    
+}
+
+header > img{
+    order: 1;
+
+    width: 80px;
+    height: 40px;
+}
+
+header > button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 88px;
+    height: 40px;
+    
+    border: 1px solid black;
+    color: white;
+    background-color: black;
+
+    order: 2;
+}
+
+header > nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 32px;
+}
+
+nav > button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+
+    
+    width: 100%;
+    height: 1342px;
+
+    padding: 64px 112px;
+}
+
+main > img{
+
+    width: 1280px;
+    height: 720px;
+}
+
+.Hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    margin-bottom: 80px;
+    gap: 32px;
+
+    width: 768px;
+    height: 320px;
+}
+
+.Hero > h1{
+    text-align: center;
+    font-size: 56px;
+}
+
+.Hero > p{
+    text-align: center;
+    
+}
+
+
+.btn-wraper{
+    
+    width: 88px;
+    height: 40px;
+
+    margin-right: 16px;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid black;
+    color: white;
+    background-color: black;
+}
+
+.btn-secondery{
+   
+    width: 88px;
+    height: 40px;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid black;
+    color: black;
+    background-color: white;
+}
+
+footer{
+    width: 100%;
+    height: 330px;
+    padding: 80px 64px;
+}
+hr{
+    border: 1px solid black;
+}
+.social-links{
+    display: flex;
+    justify-content: space-between;
+    margin: 80px;
+   
+}
+.social-links  button{
+    display: flex;
+    gap: 12px;
+}
+.social-links > button> img{
+    width: 20px;
+    height: 20px;
+}
+.social-links > nav> a{
+    margin-right: 32px;
+
+}
+.credits{
+    display: flex;
+    gap: 24px;
+    height: 54px;
+    margin: 32px;
+    
+    justify-content: center;
+    
+}
